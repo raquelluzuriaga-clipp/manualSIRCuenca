@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: SIR-CUENCA
+  structure:
+    - type: space
+      key: space-1
+      title: App Movilízate
+      path: docs
+      default: true
+      content:
+        directory: ./ManualPublico
+        language: es
